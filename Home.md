@@ -6,3 +6,8 @@
 ![redp](https://github.com/user-attachments/assets/1e20051d-547d-4e65-9556-c58b8e15c53b)
 ![rsc](https://github.com/user-attachments/assets/f1937a1f-578c-47cb-b431-c3a608471a20)
 ![240sx](https://github.com/user-attachments/assets/29764ae3-3224-4090-bbf9-e0420a54af2a)
+![LWF](https://github.com/user-attachments/assets/98da1a15-0099-4bf5-bed9-9ebbebf93cc9)
+[JordanPeticaBrandguide.pdf](https://github.com/user-attachments/files/19948430/JordanPeticaBrandguide.pdf)
+[UnxpecticaBrandGuidelines.pdf](https://github.com/user-attachments/files/19948431/UnxpecticaBrandGuidelines.pdf)
+[aimBrandGuidelines.pdf](https://github.com/user-attachments/files/19948433/aimBrandGuidelines.pdf)
+[MaaikeBrandGuidelines.pdf](https://github.com/user-attachments/files/19948434/MaaikeBrandGuidelines.pdf)
